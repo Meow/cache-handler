@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0
+
+### Changed
+
+* Caddy 2.11.9 or later is required. Go 1.26 or later is still enough to build it.
+* Dependencies are updated to their latest versions that build with Caddy 2.11.9 and Go 1.26.
+
 ## 1.2.0
 
 ### Added

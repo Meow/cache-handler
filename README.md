@@ -73,7 +73,7 @@ Known limits, besides the notice above:
 xcaddy build --with github.com/Meow/cache-handler
 ```
 
-No other module is needed. Caddy 2.11.7 or later is required, which takes Go 1.26 or later to build. `xcaddy` builds with the latest Caddy release unless told otherwise.
+No other module is needed. Caddy 2.11.9 or later is required, which takes Go 1.26 or later to build. `xcaddy` builds with the latest Caddy release unless told otherwise.
 
 ## Minimal configuration
 
